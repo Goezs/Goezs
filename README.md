@@ -6,7 +6,7 @@
 * 🔭 I’m currently working on **[TicketHub]([https://github.com](https://github.com/Goezs/ticket-project))**
 * 🌱 I’m currently learning **Machine learning & React**
 * 👯 I’m looking to collaborate on **data analysis**
-* 💬 Ask me about **React, Node.js, and Cloud Infrastructure**
+* 💬 Ask me about **Python keras, Pandas and Node.js**
 
 ---
 
